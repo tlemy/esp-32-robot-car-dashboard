@@ -1,4 +1,4 @@
-package main.java.components;
+package components;
 
 import javax.swing.*;
 import javax.swing.event.*;

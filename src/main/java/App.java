@@ -1,8 +1,6 @@
-package main.java;
-
 import javax.swing.*;
 
-import main.java.components.ConnectionForm;
+import components.ConnectionForm;
 
 public class App 
 {
